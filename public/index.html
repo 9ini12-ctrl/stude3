@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة رخصة ممارس</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#f3f9ff',
+                100: '#e8f4ff',
+                200: '#cde7ff',
+                300: '#9fd0ff',
+                400: '#68b2ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8'
+              }
+            },
+            boxShadow: {
+              soft: '0 20px 45px rgba(59,130,246,.08)'
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="min-h-screen bg-gradient-to-b from-brand-50 via-white to-sky-50 text-slate-800">
+    <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <header class="mb-8 rounded-3xl border border-white/70 bg-white/80 p-5 shadow-soft backdrop-blur">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div class="flex items-center gap-4">
+            <img src="./assets/logo-platform.svg" alt="شعار المنصة" class="h-16 w-16 rounded-2xl border border-brand-100 bg-white p-2" />
+            <div>
+              <p class="mb-1 text-sm font-medium text-brand-600">منصة تقييم الدورة</p>
+              <h1 class="text-2xl font-black text-slate-900 sm:text-3xl">منصة رخصة ممارس</h1>
+              <p class="mt-2 max-w-2xl text-sm leading-7 text-slate-600">متابعة أداء المعلمين والمعلمات خلال 12 يومًا مع تقارير تفاعلية ونِسَب إنجاز واضحة.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <img src="./assets/logo-org.svg" alt="شعار الجهة" class="h-16 w-16 rounded-2xl border border-brand-100 bg-white p-2" />
+            <a href="./app.html" class="inline-flex items-center justify-center rounded-2xl bg-brand-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-brand-200 transition hover:-translate-y-0.5 hover:bg-brand-600">دخول المنصة</a>
+          </div>
+        </div>
+      </header>
+
+      <main id="public-page" data-page="public" class="space-y-8">
+        <section class="grid gap-4 lg:grid-cols-3">
+          <div class="rounded-3xl border border-brand-100 bg-white/90 p-6 shadow-soft">
+            <h2 class="text-lg font-black text-slate-900">ماذا تعرض الصفحة العامة؟</h2>
+            <ul class="mt-4 space-y-3 text-sm leading-7 text-slate-600">
+              <li>• تقرير عن المعلمين</li>
+              <li>• تقرير عن المعلمات</li>
+              <li>• تقرير عام مجمّع</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-brand-100 bg-white/90 p-6 shadow-soft">
+            <h2 class="text-lg font-black text-slate-900">ميزات الواجهة</h2>
+            <ul class="mt-4 space-y-3 text-sm leading-7 text-slate-600">
+              <li>• Skeleton Loading أثناء التحميل</li>
+              <li>• Progress Bars متحركة</li>
+              <li>• ألوان تُعبّر عن نسبة الإنجاز</li>
+            </ul>
+          </div>
+          <div class="rounded-3xl border border-brand-100 bg-white/90 p-6 shadow-soft">
+            <h2 class="text-lg font-black text-slate-900">تنبيه</h2>
+            <p class="mt-4 text-sm leading-7 text-slate-600">يمكنك استبدال الشعارين من مجلد <span class="rounded bg-slate-100 px-2 py-1 text-xs">public/assets</span> بعد رفع شعاراتك الرسمية.</p>
+          </div>
+        </section>
+
+        <section>
+          <div class="mb-4 flex items-center justify-between">
+            <h2 class="text-2xl font-black text-slate-900">التقارير العامة</h2>
+            <button id="refresh-public" class="rounded-2xl border border-brand-200 bg-white px-4 py-2 text-sm font-bold text-brand-700 transition hover:bg-brand-50">تحديث</button>
+          </div>
+          <div id="public-overview" class="grid gap-5 lg:grid-cols-3"></div>
+        </section>
+      </main>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

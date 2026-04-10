@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>لوحة التحكم | منصة رخصة ممارس</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#f3f9ff',
+                100: '#e8f4ff',
+                200: '#cde7ff',
+                300: '#9fd0ff',
+                400: '#68b2ff',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8'
+              }
+            },
+            boxShadow: {
+              soft: '0 20px 45px rgba(59,130,246,.08)'
+            }
+          }
+        }
+      };
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="min-h-screen bg-gradient-to-b from-brand-50 via-white to-sky-50 text-slate-800">
+    <div id="app-page" data-page="app" class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
